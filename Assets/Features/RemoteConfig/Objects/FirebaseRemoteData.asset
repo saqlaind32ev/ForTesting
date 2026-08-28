@@ -1,0 +1,86 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c06a183fc1f02449a81c22885df4b8e8, type: 3}
+  m_Name: FirebaseRemoteData
+  m_EditorClassIdentifier: 
+  StringValues:
+  - Key: remote_config_version
+    DefaultValue: 
+    Value: {fileID: 11400000, guid: f24b9ffc21164458594affc4d884889d, type: 2}
+  - Key: catalog_config
+    DefaultValue: 
+    Value: {fileID: 11400000, guid: e8339e680f9cf4c30be205c33e510917, type: 2}
+  - Key: ads_control_panel
+    DefaultValue: 
+    Value: {fileID: 11400000, guid: 888d3b6bac560470cb7c1aa44c169f08, type: 2}
+  - Key: daily_reward_config
+    DefaultValue: 
+    Value: {fileID: 11400000, guid: c62ba1c96cc9e44c1aed29a9c334252b, type: 2}
+  - Key: debugger_valid_users
+    DefaultValue: 
+    Value: {fileID: 11400000, guid: c1e2f1bd56e11495fa2c5b6701fc9cbd, type: 2}
+  - Key: force_update_config
+    DefaultValue: 
+    Value: {fileID: 11400000, guid: abfa8a56b71fe4137b24480d9ed3e077, type: 2}
+  - Key: main_menu_config
+    DefaultValue: 
+    Value: {fileID: 11400000, guid: edfa08ace6b5742c9908e20c49e6ff33, type: 2}
+  - Key: piggy_bank_config
+    DefaultValue: 
+    Value: {fileID: 11400000, guid: 5d295fae0bd2d4969b5206721ace01f5, type: 2}
+  - Key: remove_ads_config
+    DefaultValue: 
+    Value: {fileID: 11400000, guid: a1ba53337973d49c0a1548bdcd9918f3, type: 2}
+  - Key: starter_pack_config
+    DefaultValue: 
+    Value: {fileID: 11400000, guid: 44920c74207b54185bd7f33b8d964e23, type: 2}
+  - Key: lives_refill_config
+    DefaultValue: 
+    Value: {fileID: 11400000, guid: c1747fc0d8d3e4bfdadc7fcb4a1c9cdb, type: 2}
+  IntValues: []
+  BoolValues: []
+  FirebaseUserProperties: {fileID: 11400000, guid: 31d532b2f358540a09e158283c8278f1, type: 2}
+  CanShowEventLogs: {fileID: 11400000, guid: c1144fed67c6b4bdc80568b39b7719c9, type: 2}
+  CacheExpirationSecond: {fileID: 11400000, guid: 6bb2070e6aa704c0e97501aac8ec0649, type: 2}
+  FirebaseRemoteConfigCheckSum: {fileID: 11400000, guid: 6cb15771ac0ab405284886b118d6a0b4, type: 2}
+  FirebaseRemoteConfigVersion: {fileID: 11400000, guid: beeb105177a2b4129a7f9161d4c0874b, type: 2}
+  FirebaseRemoteValuesUpdated: {fileID: 11400000, guid: 9f191d9aceb4d4d14bef23a659733bc1, type: 2}
+  JsonConfigsList:
+  - {fileID: 11400000, guid: dd690019b06a94b13b699c81da5edf36, type: 2}
+  - {fileID: 11400000, guid: 7e619c6e753d0400083cf68e801d0a1b, type: 2}
+  - {fileID: 11400000, guid: 9c9a5c02abd5a4f31add24f366c6e941, type: 2}
+  - {fileID: 11400000, guid: c3cdb4e32f25344dcaf2cdb233d99616, type: 2}
+  - {fileID: 11400000, guid: a56b32c848b504db5909b3258fd4adb3, type: 2}
+  - {fileID: 11400000, guid: 9d4f45fe64106482ab26718c0ef109c1, type: 2}
+  - {fileID: 11400000, guid: 9412ed1aa0fe54f818b885946faf5250, type: 2}
+  - {fileID: 11400000, guid: d0cf3bd9c5a1a4827b5a25a5d77fae50, type: 2}
+  - {fileID: 11400000, guid: 80438f407d2c444b2b47cd9462807686, type: 2}
+  - {fileID: 11400000, guid: e558bdd1bda68423cba4aae67f2ee8ac, type: 2}
+  FirebaseRemoteWizard:
+    Action: 0
+    VariableToAdd:
+      Type: 0
+      Key: 
+      StringVariable: {fileID: 0}
+      IntVariable: {fileID: 0}
+      BoolVariable: {fileID: 0}
+      IsRemoteConfig: 0
+      ScriptableObject: {fileID: 0}
+    VariableToRemove:
+      Type: 0
+      ValueType: 0
+      Key: 
+      StringVariable: {fileID: 0}
+      IntVariable: {fileID: 0}
+      BoolVariable: {fileID: 0}
+      IsRemoteConfig: 0
+      ScriptableObject: {fileID: 0}

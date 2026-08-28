@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0289fb46ba9e5462b9aa290fe17765e7, type: 3}
+  m_Name: CoinRewardAnimationConfig
+  m_EditorClassIdentifier: 
+  inControlXOffsetInitial: 5
+  inControlYOffsetInitial: 5
+  outControlXOffsetInitial: 0
+  outControlYOffsetInitial: 0
+  coinInitialDelay: 0.1
+  coinInitialMoveTime: 0.2
+  coinInitialScaleTime: 0.2
+  coinInitialColorTime: 0.2
+  coinFinalMoveTime: 0.2
+  coinFinalDelay: 0.1
+  inControlXOffsetFinal: 0
+  inControlYOffsetFinal: 0
+  outControlXOffsetFinal: -200
+  outControlYOffsetFinal: -600
+  randomXMax: 50
+  randomXMin: -50
+  randomYMax: -85
+  randomYMin: -120
+  CoinInitialScale: 3.25
+  CoinFinalScale: 2
+  CoinMoveDuration: 0.15
+  jumpPower: 200
+  numofJumps: 1
+  jumpDuration: 0.5
+  BoosterInitialSize: 1.5
+  InitialPosDuration: 0.4
+  BoosterInitialDelay: 0.02
+  DelayBeforeDisappear: 0.1
+  FinalOutDuration: 0.4
+  BoosterFinalDelay: 0.1
+  WaitAfterFinishing: 0
+  Radius: 300
+  AngleDelta: 60

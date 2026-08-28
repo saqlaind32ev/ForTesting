@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0dafb03b3c154d2388e9099c72ff189, type: 3}
+  m_Name: ProfileAnimationConfig
+  m_EditorClassIdentifier: 
+  FloaterDuration: 0.4
+  FloaterDelay: 0.5
+  FloaterVerticalMovement: 70
+  FloaterDisappearDuration: 0.2
+  FloaterEase: 9
+  FloaterInitialPosition: {x: 0, y: 0, z: 0}
+  ItemMoveInterval: 0.1
+  MoveDuration: 0.7
+  MoveEase: 11
+  MinCurve: 50
+  MaxCurve: 150
+  ScaleUpTarget: 1.4
+  ScaleUpDuration: 0.5
+  ButtonScaleUp: 1.35
+  ButtonScaleDuration: 0.2
+  ScrollDuration: 0.5
+  ScrollEase: 3
+  ItemScaleUp: 1.1
+  ItemScaleDuration: 0.15
+  ItemScaleUpEase: 3
+  ItemScaleDownEase: 2
+  InvalidUsernameFloaterVerticalMovement: 550
+  InvalidUsernameFloaterDuration: 0.4
+  InvalidUsernameFloaterEase: 9
+  InvalidUsernameFloaterDelay: 0.5
+  InvalidUsernameFloaterDisappearDuration: 0.2

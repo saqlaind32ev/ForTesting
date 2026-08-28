@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 36953ed366b1f4665b239c4692711519, type: 3}
+  m_Name: MainMenuState
+  m_EditorClassIdentifier: 
+  SCENE_INDEX: 2
+  GameState: {fileID: 11400000, guid: 3b0c28987682741b38632b74b30189ea, type: 2}
+  EditorState: {fileID: 11400000, guid: 0c2185c30dfc445499d18c8d513686a9, type: 2}
+  QualitySettingsSystem: {fileID: 11400000, guid: eecb38f6ce3e047bcb3c554b8e8087da, type: 2}
+  BackgroundSounds: {fileID: 11400000, guid: 0fbcba9217088486187bbbb2855c1438, type: 2}
+  StoreSystem: {fileID: 11400000, guid: aa48f885269d24188a47bbe1af8a5b54, type: 2}
+  LiveOpsSystem: {fileID: 11400000, guid: d40c015e46b824aa3be4fa0afcec0ebf, type: 2}
+  ForceUpdateConfig: {fileID: 11400000, guid: a56b32c848b504db5909b3258fd4adb3, type: 2}

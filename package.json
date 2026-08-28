@@ -1,0 +1,10 @@
+{
+  "description": "This is template for protos.",
+  "displayName": "Starter Kit",
+  "host": "Mindstorm Studio",
+  "name": "com.mindstorm.starter.kit",
+  "type": "template",
+  "unity": "2022.3",
+  "unityRelease": "62f2",
+  "version": "0.0.52"
+}

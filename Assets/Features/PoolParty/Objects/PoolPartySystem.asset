@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0618ff4d4e1904a518b1bb83ed3e5944, type: 3}
+  m_Name: PoolPartySystem
+  m_EditorClassIdentifier: 
+  MaxUsers: 100
+  MaxLevelsToComplete: 7
+  IAPReward:
+    Amount: 200
+    ExtraPercentage: 0
+    RewardType: {fileID: 11400000, guid: 3840e27de9c454e5793e2caefc8224d2, type: 2}
+  PoolPartyEventHasPendingRewards: {fileID: 11400000, guid: 8ff4b36b9b0374346a716808b552fff6, type: 2}
+  GameLevel: {fileID: 11400000, guid: 6f1cbf45fa7bb4fbf9b0860a638700bc, type: 2}
+  PoolPartyEventState: {fileID: 11400000, guid: ee9b9a19b33ae4b2185aee4365d3a6a2, type: 2}
+  PoolPartyEventUserCount: {fileID: 11400000, guid: 43c627d8aaf30475ea65e2e20e94baaa, type: 2}
+  PoolPartyEventWinStreak: {fileID: 11400000, guid: bebe81be814e8456ebfa9c2e739968c6, type: 2}
+  PoolPartyEventStreakCount: {fileID: 11400000, guid: 5dc4b5bfd2db64400b86ac10997f6382, type: 2}
+  PoolPartyEventJoinedStreak: {fileID: 11400000, guid: 7711a20b7af5045be9143fa22b8124e0, type: 2}
+  PoolPartyEventLifetimeWins: {fileID: 11400000, guid: f52c366791e0745c0b8ae75cfb1b6079, type: 2}
+  PoolPartyEventLifetimeJoins: {fileID: 11400000, guid: 9e564a2640a324f028cfca474ddb6bd3, type: 2}
+  PoolPartyEventLastSeenStreakCount: {fileID: 11400000, guid: 134ee2bff416448b4a79a333d7d09397, type: 2}
+  PoolPartyEventEntitiesData: {fileID: 11400000, guid: da0445c7a2b5748d589b7dd63ad4abbe, type: 2}
+  PoolPartyEventUserDataJson: {fileID: 11400000, guid: 8c01e0a88d4b246868559a7728673c6a, type: 2}
+  UserProfileAvatars: {fileID: 11400000, guid: e922f8adb2f1f4975bf23dccccd43b25, type: 2}
+  PoolPartyTimer: {fileID: 11400000, guid: 0dbebd32d37c04bc091120d6f544b043, type: 2}
+  PoolPartyRemoteConfig: {fileID: 11400000, guid: 2e1988b8b35564523bbdfb0f8e949da2, type: 2}
+  PoolPartyThemesConfig: {fileID: 11400000, guid: 7cffc326a1aad48038631263da418e1a, type: 2}

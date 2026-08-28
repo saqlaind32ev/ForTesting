@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 313c489d47c214d13a8ee3d7e972029f, type: 3}
+  m_Name: DebuggerOptions
+  m_EditorClassIdentifier: 
+  InterstitialAd: {fileID: 11400000, guid: fb0fac384ac8e4f448a1003622298568, type: 2}
+  RewardedAd: {fileID: 11400000, guid: 64c53ac71e99d480dbc526c95b2be8b9, type: 2}
+  BannerAd: {fileID: 11400000, guid: d35279fb75f3a4371b1ee4d3abfe95f8, type: 2}
+  ServerTimeSystem: {fileID: 11400000, guid: e026e403ce6a644f9ac20d3715044346, type: 2}
+  DailyRewardSystem: {fileID: 11400000, guid: 5c009e73a31c74eb796e23ee0a6d0a79, type: 2}
+  LifeSystem: {fileID: 11400000, guid: b205e7903efd249c39ffcb0ba99c1734, type: 2}
+  StarterPackSystem: {fileID: 11400000, guid: ce3c2e778435c4a92bf694e33ca608e8, type: 2}
+  BattlePassSystem: {fileID: 11400000, guid: 2a6da729efc504d71a204906ad30b6f4, type: 2}
+  PoolPartySystem: {fileID: 11400000, guid: 88ab5ba2f38e64c808f8dc0b43649d20, type: 2}
+  ConveyorBeltAnimationConfig: {fileID: 11400000, guid: 1088f7e1895b54e95a26a81debd29447, type: 2}
+  ClearBooster: {fileID: 11400000, guid: cc95e221ce5f74f1489bcd5eaf3cfbe4, type: 2}
+  ShuffleBooster: {fileID: 11400000, guid: 853b0976bc1a347ddb439e383c1ae3e1, type: 2}
+  ExtraSlotBooster: {fileID: 11400000, guid: bc9fad9fd067048849e103eccdd1a705, type: 2}
+  SkipAds: {fileID: 11400000, guid: f62edf56ea9774d3984c8edf40e457d2, type: 2}
+  RemoveAds: {fileID: 11400000, guid: 55f251b649b664e928a3a9e080a0ecfe, type: 2}
+  CanShowEventLogs: {fileID: 11400000, guid: c1144fed67c6b4bdc80568b39b7719c9, type: 2}
+  GameLevel: {fileID: 11400000, guid: 6f1cbf45fa7bb4fbf9b0860a638700bc, type: 2}
+  Coins: {fileID: 11400000, guid: 0b258b489a6e4402ba5a70807bb9a7a1, type: 2}
+  EnableTestCatalog: {fileID: 11400000, guid: 7f6fbf66845174e03a4d06628162cb98, type: 2}
+  CatalogDebuggerOptions: {fileID: 11400000, guid: 7b6ef613109104b6a9d026a43203337b, type: 2}
+  PiggyBankCoins: {fileID: 11400000, guid: ee455582d616442e6ac9329233d1234b, type: 2}

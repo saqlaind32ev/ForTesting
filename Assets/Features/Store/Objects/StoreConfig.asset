@@ -1,0 +1,114 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 58bcfc56539a946268b999a09c37987a, type: 3}
+  m_Name: StoreConfig
+  m_EditorClassIdentifier: 
+  StoreData:
+    MainMenuFullShop:
+    - Title: Starter Pack
+      ShowTitle: 0
+      Type: 4
+      ItemIds:
+      - Starter Pack
+    - Title: Novice Bundle
+      ShowTitle: 0
+      Type: 4
+      ItemIds:
+      - Novice Bundle
+    - Title: Remove Ads
+      ShowTitle: 0
+      Type: 3
+      ItemIds:
+      - Remove Ads
+    - Title: Coin Packs
+      ShowTitle: 0
+      Type: 2
+      ItemIds:
+      - Coin Pack 1
+      - Coin Pack 2
+      - Coin Pack 3
+      - Coin Pack 4
+      - Coin Pack 5
+      - Coin Pack 6
+    AllItems:
+    - Sku: com.mindstorm.proto.coinpack1
+      Title: Coin Pack 1
+      ExtraValueTag: 0
+      Rewards: []
+      BuyingCurrency: 0
+      Price: 0
+      DealType: 0
+      Source: 0
+    - Sku: com.mindstorm.proto.coinpack2
+      Title: Coin Pack 2
+      ExtraValueTag: 0
+      Rewards: []
+      BuyingCurrency: 0
+      Price: 0
+      DealType: 0
+      Source: 0
+    - Sku: com.mindstorm.proto.coinpack3
+      Title: Coin Pack 3
+      ExtraValueTag: 0
+      Rewards: []
+      BuyingCurrency: 0
+      Price: 0
+      DealType: 0
+      Source: 0
+    - Sku: com.mindstorm.proto.coinpack4
+      Title: Coin Pack 4
+      ExtraValueTag: 0
+      Rewards: []
+      BuyingCurrency: 0
+      Price: 0
+      DealType: 0
+      Source: 0
+    - Sku: com.mindstorm.proto.coinpack5
+      Title: Coin Pack 5
+      ExtraValueTag: 0
+      Rewards: []
+      BuyingCurrency: 0
+      Price: 0
+      DealType: 0
+      Source: 0
+    - Sku: com.mindstorm.proto.coinpack6
+      Title: Coin Pack 6
+      ExtraValueTag: 0
+      Rewards: []
+      BuyingCurrency: 0
+      Price: 0
+      DealType: 0
+      Source: 0
+    - Sku: com.mindstorm.proto.removeads
+      Title: Remove Ads
+      ExtraValueTag: 0
+      Rewards: []
+      BuyingCurrency: 0
+      Price: 0
+      DealType: 0
+      Source: 0
+    - Sku: com.mindstorm.proto.novicebundle1
+      Title: Novice Bundle
+      ExtraValueTag: 0
+      Rewards: []
+      BuyingCurrency: 0
+      Price: 0
+      DealType: 0
+      Source: 0
+    - Sku: com.mindstorm.proto.starterpackoffer
+      Title: Starter Pack
+      ExtraValueTag: 0
+      Rewards: []
+      BuyingCurrency: 0
+      Price: 0
+      DealType: 1
+      Source: 0

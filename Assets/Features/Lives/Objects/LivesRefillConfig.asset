@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 04a861e0f1a1542809ed2099e404c5cf, type: 3}
+  m_Name: LivesRefillConfig
+  m_EditorClassIdentifier: 
+  RemoteJsonVariable: {fileID: 11400000, guid: c1747fc0d8d3e4bfdadc7fcb4a1c9cdb, type: 2}
+  FirebaseActivationEvent: 
+  JsonDataForFirebase:
+    MinLevel: 0
+    MaxLevel: 0
+    IsEnabled: 0
+    UserTag: NoTag
+    ExperimentName: NoExperiment
+    MinimumRvLevel: 5
+    RefillLivesPrice: 200
+    TimeForOneLife: 1800
+    RVRefillAmount: 1
+    CanGiveFirstFreeRefill: 1

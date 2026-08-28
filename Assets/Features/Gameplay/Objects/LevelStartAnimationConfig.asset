@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f16d6f86fda1248ce8672b47a1280cd4, type: 3}
+  m_Name: LevelStartAnimationConfig
+  m_EditorClassIdentifier: 
+  HeaderInitialPosition: {x: 0, y: 1800, z: 0}
+  BottomInitialPosition: {x: 0, y: -2200, z: 0}
+  HeaderTargetPosition: {x: 0, y: 1205, z: 0}
+  BottomTargetPosition: {x: 0, y: -1173, z: 0}
+  BottomInitialY: -600
+  BottomTargetY: 0
+  MoveDuration: 0.4
+  InitialDelay: 0.2
+  MoveInEase: 12
+  MoveOutEase: 2

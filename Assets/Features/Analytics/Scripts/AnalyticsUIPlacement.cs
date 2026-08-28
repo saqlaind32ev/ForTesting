@@ -1,0 +1,35 @@
+namespace Analytics
+{
+    public enum UIPlacement
+    {
+        undefined,
+        gameplay,
+        ui_shop_view,
+        ui_coin_refresh_view,
+        ui_quest_view,
+        ui_party_slot_view,
+        ui_spin_view,
+        ui_spin_out_of_tokens,
+        ui_forced_inter_view,
+        ui_out_of_coins,
+        ui_slots_out_of_gold,
+        ui_out_of_potions,
+        ui_out_of_bucks,
+        ui_main_menu,
+        upcoming_prize_view,
+        upgrade_view,
+        super_coin_cannon_view,
+        party_slot_view,
+        grand_wheel,
+        coin_lab,
+        prize_cabinet,
+        options,
+        slot_machine,
+        player_editor,
+        spawner,
+        level_complete_view,
+        refill_lives_view,
+        booster_refill_view,
+        extra_slot_view,
+    }
+}

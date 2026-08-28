@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ce12c8b157d44bae80cdcbbcf410577, type: 3}
+  m_Name: AnalyticsTracker
+  m_EditorClassIdentifier: 
+  Level: {fileID: 11400000, guid: 6f1cbf45fa7bb4fbf9b0860a638700bc, type: 2}
+  LevelAttempts: {fileID: 11400000, guid: 1553551c91a244b3886e198bb4fef225, type: 2}
+  LifetimeMoves: {fileID: 11400000, guid: 01426f6897edc450589becb415feef33, type: 2}
+  LifetimeDeadMoves: {fileID: 11400000, guid: 849350b49ef5840568e1c198ffc6d4db, type: 2}
+  CurrentMovesCount: {fileID: 11400000, guid: 4925173f815b249ba9107473ed6a9f7f, type: 2}
+  DeadMovesCount: {fileID: 11400000, guid: 03606bbfac7d8420e8a860b2f869adac, type: 2}
+  LevelStartTime: {fileID: 11400000, guid: 2b6f9010f7a2e41fc983cb8874f14c7f, type: 2}
+  PlayOnsUsed: {fileID: 11400000, guid: 8c7063ba1f9bd41cdac22ed9334b0223, type: 2}
+  ExtraSlotsUsed: {fileID: 11400000, guid: 00177f3e7b21f4cfdb7cbb13c31b5b83, type: 2}
+  Coins: {fileID: 11400000, guid: 0b258b489a6e4402ba5a70807bb9a7a1, type: 2}
+  CurrentLevelTotalIAPRevenue: {fileID: 11400000, guid: 735a81b66aadc49c19ea456ef4069c80, type: 2}
+  CatalogSystem: {fileID: 11400000, guid: b2eef0e959b754df1b992d8dcc393855, type: 2}

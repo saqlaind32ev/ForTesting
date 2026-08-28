@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eae8761cc1bdc446b9d8c14aff791816, type: 3}
+  m_Name: DailyRewardSystem
+  m_EditorClassIdentifier: 
+  RemoteConfig: {fileID: 11400000, guid: 9c9a5c02abd5a4f31add24f366c6e941, type: 2}
+  RewardServiceProvider: {fileID: 11400000, guid: a4373f047040c4e0c870bd1e9f42a8e1, type: 2}
+  Level: {fileID: 11400000, guid: 6f1cbf45fa7bb4fbf9b0860a638700bc, type: 2}
+  FreeRefreshTime: {fileID: 11400000, guid: c8e9d5276bf7249cc8cea4524befa994, type: 2}
+  RVCurrentIndex: {fileID: 11400000, guid: 8a2dbca4dcffa434188485e0497109d4, type: 2}
+  RVRefreshTime: {fileID: 11400000, guid: b72c09a1c551d45f88ccad99fa8efcaa, type: 2}

@@ -1,0 +1,239 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1b7b659e98b7340fea9b5727108b862d, type: 3}
+  m_Name: UserProfileAvatars
+  m_EditorClassIdentifier: 
+  Avatars:
+  - ProfileInfoType: 1
+    UnlockingType: 0
+    UnlockLevel: 0
+    UnlockVariable: {fileID: 0}
+    UnlockVariableName: 
+    ItemSprite: {fileID: 419226797, guid: 9b561bd3400764eb599e039c512d5de3, type: 3}
+  - ProfileInfoType: 1
+    UnlockingType: 0
+    UnlockLevel: 0
+    UnlockVariable: {fileID: 0}
+    UnlockVariableName: 
+    ItemSprite: {fileID: -814411007, guid: 83631fe505cbd45c5813ae6984f8e735, type: 3}
+  - ProfileInfoType: 1
+    UnlockingType: 0
+    UnlockLevel: 0
+    UnlockVariable: {fileID: 0}
+    UnlockVariableName: 
+    ItemSprite: {fileID: 1082896011, guid: 082cc236e84b34773ad24537fc4bb255, type: 3}
+  - ProfileInfoType: 1
+    UnlockingType: 0
+    UnlockLevel: 0
+    UnlockVariable: {fileID: 0}
+    UnlockVariableName: 
+    ItemSprite: {fileID: -837994944, guid: 51d53a213e8c24605be644e188242c8f, type: 3}
+  - ProfileInfoType: 1
+    UnlockingType: 0
+    UnlockLevel: 0
+    UnlockVariable: {fileID: 0}
+    UnlockVariableName: 
+    ItemSprite: {fileID: -1947756189, guid: d409435370c61429e8ed600f20abbe41, type: 3}
+  - ProfileInfoType: 1
+    UnlockingType: 0
+    UnlockLevel: 0
+    UnlockVariable: {fileID: 0}
+    UnlockVariableName: 
+    ItemSprite: {fileID: -1832629269, guid: 6959fbe4ee7b649908b78767fc0fa54d, type: 3}
+  - ProfileInfoType: 1
+    UnlockingType: 0
+    UnlockLevel: 0
+    UnlockVariable: {fileID: 0}
+    UnlockVariableName: 
+    ItemSprite: {fileID: -120747407, guid: 8d6984cbf91ae4094b5d35ee04e64b0b, type: 3}
+  - ProfileInfoType: 1
+    UnlockingType: 0
+    UnlockLevel: 0
+    UnlockVariable: {fileID: 0}
+    UnlockVariableName: 
+    ItemSprite: {fileID: -813126919, guid: 5a98ec63bddb341d1b0f58a39e5cdd16, type: 3}
+  - ProfileInfoType: 1
+    UnlockingType: 0
+    UnlockLevel: 0
+    UnlockVariable: {fileID: 0}
+    UnlockVariableName: 
+    ItemSprite: {fileID: 797800121, guid: 648ac0418dcb74ee48a09d871f4dc1fa, type: 3}
+  - ProfileInfoType: 1
+    UnlockingType: 0
+    UnlockLevel: 0
+    UnlockVariable: {fileID: 0}
+    UnlockVariableName: 
+    ItemSprite: {fileID: 761641789, guid: 55975820357ed4d60afc896c1af622d7, type: 3}
+  - ProfileInfoType: 1
+    UnlockingType: 0
+    UnlockLevel: 0
+    UnlockVariable: {fileID: 0}
+    UnlockVariableName: 
+    ItemSprite: {fileID: -225301625, guid: ef3491dcbf6b34a3eba3242653df9d52, type: 3}
+  - ProfileInfoType: 1
+    UnlockingType: 0
+    UnlockLevel: 0
+    UnlockVariable: {fileID: 0}
+    UnlockVariableName: 
+    ItemSprite: {fileID: -232966021, guid: 34adb318c37e0455eb50cc5fae67e748, type: 3}
+  - ProfileInfoType: 1
+    UnlockingType: 0
+    UnlockLevel: 0
+    UnlockVariable: {fileID: 0}
+    UnlockVariableName: 
+    ItemSprite: {fileID: 1545878788, guid: 0b5d3c4e2c143454bbaa8330b77d0921, type: 3}
+  - ProfileInfoType: 1
+    UnlockingType: 0
+    UnlockLevel: 25
+    UnlockVariable: {fileID: 0}
+    UnlockVariableName: 
+    ItemSprite: {fileID: -1358516653, guid: 00bdba889405c4ec694f657b10b4bdd4, type: 3}
+  - ProfileInfoType: 1
+    UnlockingType: 0
+    UnlockLevel: 95
+    UnlockVariable: {fileID: 0}
+    UnlockVariableName: 
+    ItemSprite: {fileID: -1634642424, guid: 69106ff5663c44c91a1e0a6be2ff5da7, type: 3}
+  - ProfileInfoType: 1
+    UnlockingType: 0
+    UnlockLevel: 195
+    UnlockVariable: {fileID: 0}
+    UnlockVariableName: 
+    ItemSprite: {fileID: -512064609, guid: a633777ab924b4c9580f91b5960c3efe, type: 3}
+  - ProfileInfoType: 1
+    UnlockingType: 0
+    UnlockLevel: 295
+    UnlockVariable: {fileID: 0}
+    UnlockVariableName: 
+    ItemSprite: {fileID: 1618260230, guid: 26a5bd3b2ac364f879ec0dcc21e18610, type: 3}
+  - ProfileInfoType: 1
+    UnlockingType: 0
+    UnlockLevel: 395
+    UnlockVariable: {fileID: 0}
+    UnlockVariableName: 
+    ItemSprite: {fileID: 1084258407, guid: 2e0116d63412044449020f2fe0e368de, type: 3}
+  - ProfileInfoType: 1
+    UnlockingType: 0
+    UnlockLevel: 495
+    UnlockVariable: {fileID: 0}
+    UnlockVariableName: 
+    ItemSprite: {fileID: -2078832899, guid: 6b3291ed96e974c51b25864cbdae9bff, type: 3}
+  - ProfileInfoType: 1
+    UnlockingType: 0
+    UnlockLevel: 595
+    UnlockVariable: {fileID: 0}
+    UnlockVariableName: 
+    ItemSprite: {fileID: -1201951139, guid: c2c09bc9049e94f87a6dd1d3ae160c69, type: 3}
+  - ProfileInfoType: 1
+    UnlockingType: 0
+    UnlockLevel: 695
+    UnlockVariable: {fileID: 0}
+    UnlockVariableName: 
+    ItemSprite: {fileID: -1076940054, guid: f9c008b84a870454b96edd9d9a6b2e25, type: 3}
+  - ProfileInfoType: 1
+    UnlockingType: 0
+    UnlockLevel: 795
+    UnlockVariable: {fileID: 0}
+    UnlockVariableName: 
+    ItemSprite: {fileID: -755718452, guid: 7afa6f3d259374c6eb2bf52dcb3669a1, type: 3}
+  - ProfileInfoType: 1
+    UnlockingType: 0
+    UnlockLevel: 895
+    UnlockVariable: {fileID: 0}
+    UnlockVariableName: 
+    ItemSprite: {fileID: -525492998, guid: 80b25cabb3def48a9b7639282756aae5, type: 3}
+  - ProfileInfoType: 1
+    UnlockingType: 0
+    UnlockLevel: 995
+    UnlockVariable: {fileID: 0}
+    UnlockVariableName: 
+    ItemSprite: {fileID: 37408098, guid: b38e80e106ead441d8fa6ddb971bd8f3, type: 3}
+  Frames:
+  - ProfileInfoType: 2
+    UnlockingType: 0
+    UnlockLevel: 0
+    UnlockVariable: {fileID: 0}
+    UnlockVariableName: 
+    ItemSprite: {fileID: 21300000, guid: 89b156c30c1b64b06ab5064df01106f0, type: 3}
+  - ProfileInfoType: 2
+    UnlockingType: 0
+    UnlockLevel: 0
+    UnlockVariable: {fileID: 0}
+    UnlockVariableName: 
+    ItemSprite: {fileID: 21300000, guid: 3078bf7d51f0e412da7e5ed6bfad7108, type: 3}
+  - ProfileInfoType: 2
+    UnlockingType: 0
+    UnlockLevel: 0
+    UnlockVariable: {fileID: 0}
+    UnlockVariableName: 
+    ItemSprite: {fileID: 21300000, guid: b415d1c03508b45b5aa9a15c11bdee6d, type: 3}
+  - ProfileInfoType: 2
+    UnlockingType: 0
+    UnlockLevel: 45
+    UnlockVariable: {fileID: 0}
+    UnlockVariableName: 
+    ItemSprite: {fileID: 21300000, guid: 8f660fe09a5c14397bb4e3d7e91c0b38, type: 3}
+  - ProfileInfoType: 2
+    UnlockingType: 0
+    UnlockLevel: 145
+    UnlockVariable: {fileID: 0}
+    UnlockVariableName: 
+    ItemSprite: {fileID: 21300000, guid: b76cdaf5cda2b4636bc2a4002ff04c8b, type: 3}
+  - ProfileInfoType: 2
+    UnlockingType: 0
+    UnlockLevel: 245
+    UnlockVariable: {fileID: 0}
+    UnlockVariableName: 
+    ItemSprite: {fileID: 21300000, guid: 3c39728b063f44f7cb969013e9a021a6, type: 3}
+  - ProfileInfoType: 2
+    UnlockingType: 0
+    UnlockLevel: 345
+    UnlockVariable: {fileID: 0}
+    UnlockVariableName: 
+    ItemSprite: {fileID: 21300000, guid: 61c694d01b42443b29c3390610453b39, type: 3}
+  - ProfileInfoType: 2
+    UnlockingType: 0
+    UnlockLevel: 445
+    UnlockVariable: {fileID: 0}
+    UnlockVariableName: 
+    ItemSprite: {fileID: 21300000, guid: 3b391bd6a22994484bca1690687d440d, type: 3}
+  - ProfileInfoType: 2
+    UnlockingType: 0
+    UnlockLevel: 545
+    UnlockVariable: {fileID: 0}
+    UnlockVariableName: 
+    ItemSprite: {fileID: 21300000, guid: b20211e2eb91743d48d39d5bb4939568, type: 3}
+  - ProfileInfoType: 2
+    UnlockingType: 0
+    UnlockLevel: 645
+    UnlockVariable: {fileID: 0}
+    UnlockVariableName: 
+    ItemSprite: {fileID: 21300000, guid: 229229d9ddfb1474b8160dc23ecc7892, type: 3}
+  - ProfileInfoType: 2
+    UnlockingType: 0
+    UnlockLevel: 745
+    UnlockVariable: {fileID: 0}
+    UnlockVariableName: 
+    ItemSprite: {fileID: 21300000, guid: 177e75843820e4b4693d117841ce673f, type: 3}
+  - ProfileInfoType: 2
+    UnlockingType: 0
+    UnlockLevel: 845
+    UnlockVariable: {fileID: 0}
+    UnlockVariableName: 
+    ItemSprite: {fileID: 21300000, guid: 8f208f2ddd258429fada159328b93b30, type: 3}
+  - ProfileInfoType: 2
+    UnlockingType: 0
+    UnlockLevel: 945
+    UnlockVariable: {fileID: 0}
+    UnlockVariableName: 
+    ItemSprite: {fileID: 21300000, guid: 4333e377a2ce244839db44297f1d1d2d, type: 3}
+  Level: {fileID: 11400000, guid: 6f1cbf45fa7bb4fbf9b0860a638700bc, type: 2}

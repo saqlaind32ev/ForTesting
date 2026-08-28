@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "580379596277",
+    "project_id": "jig-pix-puzzle",
+    "storage_bucket": "jig-pix-puzzle.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:580379596277:android:014208330d3bb2fce3bcbc",
+        "android_client_info": {
+          "package_name": "com.mindstorm.jigpix"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBvOkQp-tIKMUdSZFjWbR6_PoCmjcWRXWI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

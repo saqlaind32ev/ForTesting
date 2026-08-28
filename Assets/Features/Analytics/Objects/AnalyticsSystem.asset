@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2cd57d124d67d4391ba735bdaf6cadc3, type: 3}
+  m_Name: AnalyticsSystem
+  m_EditorClassIdentifier: 
+  AnalyticsTracker: {fileID: 11400000, guid: 69891c3a49cbb4d0a8675d0cec231ffa, type: 2}
+  AnalyticsMALogger: {fileID: 11400000, guid: 0a87df6e705ff468f8019d2cd9dbda97, type: 2}
+  AnalyticsFacebookLogger: {fileID: 11400000, guid: 59e6f375b38414122b864d057676c76b, type: 2}

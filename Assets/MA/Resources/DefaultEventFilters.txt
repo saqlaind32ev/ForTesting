@@ -1,0 +1,115 @@
+{
+  "Version": "1-Default",
+  "CacheUpdateInterval": 86400,
+  "MaxEventsLimit": 300,
+  "AllowedEvents": {
+    "ma_first_app_open": {
+      "EventId": "ma_first_app_open",
+      "Token": "",
+      "SkipMaxEventLimit": false,
+      "CustomersOnly": false,
+      "MinLevel": -1,
+      "MaxLevel": -1,
+      "MaxDaysSinceInstall": -1,
+      "MinDaysSinceInstall": -1,
+      "MaxSession": -1,
+      "MinSession": -1
+    },
+    "ma_interstitial_show": {
+      "EventId": "ma_interstitial_show",
+      "Token": "",
+      "SkipMaxEventLimit": true,
+      "CustomersOnly": false,
+      "MinLevel": -1,
+      "MaxLevel": -1,
+      "MaxDaysSinceInstall": -1,
+      "MinDaysSinceInstall": -1,
+      "MaxSession": -1,
+      "MinSession": -1
+    },
+    "ma_reward_video_show": {
+      "EventId": "ma_reward_video_show",
+      "Token": "",
+      "SkipMaxEventLimit": true,
+      "CustomersOnly": false,
+      "MinLevel": -1,
+      "MaxLevel": -1,
+      "MaxDaysSinceInstall": -1,
+      "MinDaysSinceInstall": -1,
+      "MaxSession": -1,
+      "MinSession": -1
+    },
+    "ma_progression_step": {
+      "EventId": "ma_progression_step",
+      "Token": "",
+      "SkipMaxEventLimit": false,
+      "CustomersOnly": false,
+      "MinLevel": -1,
+      "MaxLevel": -1,
+      "MaxDaysSinceInstall": -1,
+      "MinDaysSinceInstall": -1,
+      "MaxSession": -1,
+      "MinSession": -1
+    },
+    "ma_progression_abandoned": {
+      "EventId": "ma_progression_abandoned",
+      "Token": "",
+      "SkipMaxEventLimit": false,
+      "CustomersOnly": false,
+      "MinLevel": -1,
+      "MaxLevel": -1,
+      "MaxDaysSinceInstall": -1,
+      "MinDaysSinceInstall": -1,
+      "MaxSession": -1,
+      "MinSession": -1
+    },
+    "ma_progression_complete": {
+      "EventId": "ma_progression_complete",
+      "Token": "",
+      "SkipMaxEventLimit": false,
+      "CustomersOnly": false,
+      "MinLevel": -1,
+      "MaxLevel": -1,
+      "MaxDaysSinceInstall": -1,
+      "MinDaysSinceInstall": -1,
+      "MaxSession": -1,
+      "MinSession": -1
+    },
+    "ma_progression_fail": {
+      "EventId": "ma_progression_fail",
+      "Token": "",
+      "SkipMaxEventLimit": false,
+      "CustomersOnly": false,
+      "MinLevel": -1,
+      "MaxLevel": -1,
+      "MaxDaysSinceInstall": -1,
+      "MinDaysSinceInstall": -1,
+      "MaxSession": -1,
+      "MinSession": -1
+    },
+    "ma_progression_started": {
+      "EventId": "ma_progression_started",
+      "Token": "",
+      "SkipMaxEventLimit": false,
+      "CustomersOnly": false,
+      "MinLevel": -1,
+      "MaxLevel": -1,
+      "MaxDaysSinceInstall": -1,
+      "MinDaysSinceInstall": -1,
+      "MaxSession": -1,
+      "MinSession": -1
+    },
+    "ma_heartbeat": {
+      "EventId": "ma_heartbeat",
+      "Token": "",
+      "SkipMaxEventLimit": false,
+      "CustomersOnly": false,
+      "MinLevel": -1,
+      "MaxLevel": -1,
+      "MaxDaysSinceInstall": -1,
+      "MinDaysSinceInstall": -1,
+      "MaxSession": -1,
+      "MinSession": -1
+    }
+  }
+}

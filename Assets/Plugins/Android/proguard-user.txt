@@ -1,0 +1,38 @@
+# Unity
+-keep class com.unity3d.player.** { *; }
+
+# Adjust SDK
+-keep class com.adjust.sdk.** { *; }
+-keepclassmembers class com.adjust.sdk.** { *; }
+-keep public class com.adjust.sdk.**{*;}
+
+# Play Install Referrer
+-keep public class com.android.installreferrer.** { *; }
+
+# getInstallSourceInfo related
+-keep class android.content.pm.PackageManager { *; }
+-keep class android.content.pm.InstallSourceInfo { *; }
+-keepclassmembers class android.content.pm.PackageManager {
+    public android.content.pm.InstallSourceInfo getInstallSourceInfo(java.lang.String);
+}
+
+# Facebook
+-keep class com.facebook.** { *; }
+
+# Your custom classes (replace with your real package)
+-keep class your.package.name.CheckInstallSource { *; }
+-keepclassmembers class your.package.name.CheckInstallSource {
+    public *;
+}
+
+# Google Play Services (Android Only)
+-keep class com.google.android.gms.common.ConnectionResult {
+    int SUCCESS;
+}
+-keep class com.google.android.gms.ads.identifier.AdvertisingIdClient {
+    com.google.android.gms.ads.identifier.AdvertisingIdClient$Info getAdvertisingIdInfo(android.content.Context);
+}
+-keep class com.google.android.gms.ads.identifier.AdvertisingIdClient$Info {
+    java.lang.String getId();
+    boolean isLimitAdTrackingEnabled();
+}

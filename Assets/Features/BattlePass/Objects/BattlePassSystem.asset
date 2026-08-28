@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4afb826840462490d98a6f5827819fbe, type: 3}
+  m_Name: BattlePassSystem
+  m_EditorClassIdentifier: 
+  HasFailPenalty: 0
+  RepeatLastCheckpoint: 0
+  BattlePassRemoteConfig: {fileID: 11400000, guid: ad4dde6eafe294ee7b43fdc49c598392, type: 2}
+  BattlePassThemesConfig: {fileID: 11400000, guid: ccb55c9b1adf24e7f90a83d4cbef46ec, type: 2}
+  LifeSystem: {fileID: 11400000, guid: b205e7903efd249c39ffcb0ba99c1734, type: 2}
+  LiveOpsRewardData: {fileID: 11400000, guid: 9db43bd08c7344a8582dce007ed618b9, type: 2}
+  RewardServiceProvider: {fileID: 11400000, guid: a4373f047040c4e0c870bd1e9f42a8e1, type: 2}
+  CoinRewardType: {fileID: 11400000, guid: 3840e27de9c454e5793e2caefc8224d2, type: 2}
+  BattlePassIAPItem: {fileID: 11400000, guid: 15c7a5009262a4d14b73c523e5b3597a, type: 2}
+  BattlePassView: {fileID: 1273225637243325217, guid: 6ade0c45819fa4eaebd87a85e4914174, type: 3}
+  BattlePassEndView: {fileID: 1743800209364631722, guid: 4313e2e2a56f647c593854cd6d26dbdf, type: 3}
+  BattlePassIAPView: {fileID: 4701936366851384333, guid: 7abacc6e39f9e45b18d58b920bd1c2f1, type: 3}
+  BattlePassBonusBankView: {fileID: 3098236615361977946, guid: 274831309dcf04008a786be4d78a008f, type: 3}
+  BattlePassInviteView: {fileID: 488547129380953911, guid: aad54a8ebc45f4fd9b6e8dafb73f2188, type: 3}
+  StateIndex: {fileID: 11400000, guid: 71cc0b6d122e747058b3ace66d30195f, type: 2}
+  LastTime: {fileID: 11400000, guid: bf2c0ec0b85b04bc1ab61e6baddb1360, type: 2}
+  KeysCount: {fileID: 11400000, guid: 2ad8273cf6a5f4388b15133795b5387c, type: 2}
+  KeysCountForCheckPoint: {fileID: 11400000, guid: 721a1887b312e4ae99535752a06475ef, type: 2}
+  CheckPointIndex: {fileID: 11400000, guid: e7907edcceba34187b4c7558380b6326, type: 2}
+  GameLevel: {fileID: 11400000, guid: 6f1cbf45fa7bb4fbf9b0860a638700bc, type: 2}
+  KeysCountForBonusBank: {fileID: 11400000, guid: 7025c18cc98b7431585866b615e65b0b, type: 2}
+  BonusBankPendingReward: {fileID: 11400000, guid: 5787ed5d81f874da09a92e5feebf0bb8, type: 2}
+  LastPlayedDate: {fileID: 11400000, guid: 1be590b133df84f1eb9fb5c82c945ba9, type: 2}
+  LastSeenCheckPointIndex: {fileID: 11400000, guid: da2643bad352f44ea8ff35ea49067da7, type: 2}
+  LastSeenCheckPointKeyCount: {fileID: 11400000, guid: 78cb4d8939f3b4f34825921538c66d55, type: 2}
+  BonusBankCheckpointIndex: {fileID: 11400000, guid: f8b01df5473424c6aa36344560c654d0, type: 2}
+  PendingRewardsJson: {fileID: 11400000, guid: d2357192d52174de38b061323f785e9f, type: 2}
+  BattlePassUserDataJson: {fileID: 11400000, guid: 37969c0977f7b4fe5b268f3f0c009a1f, type: 2}
+  HasGoldPass: {fileID: 11400000, guid: 324fc13a154e14c9899b46876b304eec, type: 2}
+  BattlePassActive: {fileID: 11400000, guid: 927a931011067443e95aabc1c3a078c1, type: 2}
+  CanShowBattlePassFTUE: {fileID: 11400000, guid: 66c1b460c14424278a933879a64f237f, type: 2}

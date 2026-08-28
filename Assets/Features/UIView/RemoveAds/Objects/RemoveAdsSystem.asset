@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b3f687b02a87749c68bd6a24ff713f92, type: 3}
+  m_Name: RemoveAdsSystem
+  m_EditorClassIdentifier: 
+  ApplicationUserState: {fileID: 11400000, guid: 7516042adda2a49ca94d08cdc25be363, type: 2}
+  Config: {fileID: 11400000, guid: d0cf3bd9c5a1a4827b5a25a5d77fae50, type: 2}
+  NumIntersSeen: {fileID: 11400000, guid: 6cb86d6103ed244918b3e50b7ae8ac58, type: 2}
+  NumRemoveAdsPopUpsSeen: {fileID: 11400000, guid: 20d9982e6512645e38e83ea95f874b53, type: 2}
+  HasPurchasedRemoveAds: {fileID: 11400000, guid: 55f251b649b664e928a3a9e080a0ecfe, type: 2}

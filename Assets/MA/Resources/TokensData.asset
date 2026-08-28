@@ -1,0 +1,306 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0e4a83e25bf564c73a5aa2b02108f4b1, type: 3}
+  m_Name: TokensData
+  m_EditorClassIdentifier: 
+  Android:
+  - EventId: 104
+    Token: nperz3
+  - EventId: 50
+    Token: rmqr0m
+  - EventId: 125
+    Token: 8wipuv
+  - EventId: 124
+    Token: 74rron
+  - EventId: 126
+    Token: 43nn02
+  - EventId: 8
+    Token: tbh4t4
+  - EventId: 5
+    Token: rwb6b0
+  - EventId: 85
+    Token: 3dpo1t
+  - EventId: 6
+    Token: 4kdzs2
+  - EventId: 142
+    Token: 3v3t7u
+  - EventId: 1
+    Token: f886jg
+  - EventId: 4
+    Token: 9eprd7
+  - EventId: 106
+    Token: 13jrr9
+  - EventId: 3
+    Token: e5w6mf
+  - EventId: 145
+    Token: 8z11a4
+  - EventId: 144
+    Token: t921ys
+  - EventId: 109
+    Token: qfpurc
+  - EventId: 9
+    Token: xuw36l
+  - EventId: 86
+    Token: u9yp3t
+  - EventId: 87
+    Token: j1o51r
+  - EventId: 2
+    Token: 1jryv9
+  - EventId: 27
+    Token: 98luja
+  - EventId: 25
+    Token: axogvu
+  - EventId: 26
+    Token: 2472pw
+  - EventId: 23
+    Token: smw3o2
+  - EventId: 200
+    Token: ifnp37
+  - EventId: 203
+    Token: audnxd
+  - EventId: 204
+    Token: d55onl
+  - EventId: 201
+    Token: 9cwyoj
+  - EventId: 202
+    Token: rlidcj
+  - EventId: 24
+    Token: nff5b8
+  - EventId: 187
+    Token: mo75bc
+  - EventId: 186
+    Token: vf7f2f
+  - EventId: 188
+    Token: q4ona7
+  - EventId: 146
+    Token: e84kpx
+  - EventId: 102
+    Token: hjbez8
+  - EventId: 7
+    Token: lodyzz
+  - EventId: 148
+    Token: 4heh9l
+  - EventId: 143
+    Token: xl5y1u
+  - EventId: 141
+    Token: apjqgx
+  - EventId: 147
+    Token: qplbez
+  - EventId: 165
+    Token: g2v6y3
+  - EventId: 168
+    Token: 9s5cva
+  - EventId: 230
+    Token: b0dmpx
+  - EventId: 233
+    Token: 8w9rcr
+  - EventId: 234
+    Token: ywzg72
+  - EventId: 231
+    Token: iqnbfa
+  - EventId: 232
+    Token: d7ib85
+  - EventId: 167
+    Token: cq69v9
+  - EventId: 163
+    Token: w7boci
+  - EventId: 166
+    Token: ms7wpr
+  - EventId: 40
+    Token: qxywes
+  - EventId: 43
+    Token: 8whxg0
+  - EventId: 41
+    Token: dgw9hr
+  - EventId: 42
+    Token: iax9t8
+  - EventId: 38
+    Token: 9fpygk
+  - EventId: 215
+    Token: hfegmb
+  - EventId: 218
+    Token: h4v5dy
+  - EventId: 219
+    Token: mntsbz
+  - EventId: 216
+    Token: a30370
+  - EventId: 217
+    Token: wls9y3
+  - EventId: 39
+    Token: vem9sp
+  - EventId: 72
+    Token: r5d50t
+  - EventId: 71
+    Token: on565h
+  - EventId: 70
+    Token: yf8sik
+  - EventId: 103
+    Token: 5tiatp
+  - EventId: 107
+    Token: m01ltu
+  - EventId: 108
+    Token: ecpatv
+  - EventId: 185
+    Token: go7gnk
+  - EventId: 183
+    Token: 2pmcjz
+  - EventId: 184
+    Token: 4tgo87
+  - EventId: 105
+    Token: o27vqp
+  IOS:
+  - EventId: 104
+    Token: fbjytn
+  - EventId: 51
+    Token: 8bzl1t
+  - EventId: 50
+    Token: cwyev4
+  - EventId: 125
+    Token: ykpoyf
+  - EventId: 124
+    Token: mk7m98
+  - EventId: 126
+    Token: k1jhne
+  - EventId: 8
+    Token: 4gsew8
+  - EventId: 5
+    Token: lmouc1
+  - EventId: 85
+    Token: rbj3f6
+  - EventId: 6
+    Token: 56f8sn
+  - EventId: 142
+    Token: j57eif
+  - EventId: 1
+    Token: gkrgbg
+  - EventId: 4
+    Token: ipmmk5
+  - EventId: 106
+    Token: z6ikya
+  - EventId: 3
+    Token: advo5v
+  - EventId: 145
+    Token: 5lwp08
+  - EventId: 144
+    Token: n0xxgb
+  - EventId: 109
+    Token: d2llv8
+  - EventId: 9
+    Token: 9ef4p9
+  - EventId: 86
+    Token: 1iiat8
+  - EventId: 87
+    Token: da77xf
+  - EventId: 2
+    Token: 6qr298
+  - EventId: 27
+    Token: 40yi7o
+  - EventId: 25
+    Token: jkradc
+  - EventId: 26
+    Token: berwwd
+  - EventId: 23
+    Token: he2pgr
+  - EventId: 200
+    Token: q2gyf9
+  - EventId: 203
+    Token: tfwqvg
+  - EventId: 204
+    Token: 6vm4f1
+  - EventId: 201
+    Token: stqvwt
+  - EventId: 202
+    Token: t4o934
+  - EventId: 24
+    Token: 7xzvsy
+  - EventId: 187
+    Token: nv32o7
+  - EventId: 186
+    Token: yan2fp
+  - EventId: 188
+    Token: y4zt7b
+  - EventId: 146
+    Token: otf5s9
+  - EventId: 102
+    Token: dh6az2
+  - EventId: 7
+    Token: n4oo32
+  - EventId: 148
+    Token: a6b156
+  - EventId: 143
+    Token: 289v0q
+  - EventId: 141
+    Token: nlt6ma
+  - EventId: 147
+    Token: rb8khi
+  - EventId: 165
+    Token: tsten7
+  - EventId: 168
+    Token: 1t8g84
+  - EventId: 230
+    Token: 8x5nxa
+  - EventId: 233
+    Token: v475is
+  - EventId: 234
+    Token: 7hczhy
+  - EventId: 231
+    Token: 54cfm2
+  - EventId: 232
+    Token: mtudrh
+  - EventId: 167
+    Token: eyu9cc
+  - EventId: 163
+    Token: z5tqmb
+  - EventId: 166
+    Token: 1h298n
+  - EventId: 40
+    Token: vgfa99
+  - EventId: 43
+    Token: 6uq2g2
+  - EventId: 41
+    Token: pf78oh
+  - EventId: 42
+    Token: 7iukxw
+  - EventId: 38
+    Token: rn05v4
+  - EventId: 215
+    Token: dqzycp
+  - EventId: 218
+    Token: 189h3m
+  - EventId: 219
+    Token: v3lsv9
+  - EventId: 216
+    Token: ugzhqr
+  - EventId: 217
+    Token: ksqans
+  - EventId: 39
+    Token: au6ztr
+  - EventId: 72
+    Token: m3lmfz
+  - EventId: 71
+    Token: t1bp39
+  - EventId: 70
+    Token: e6d0k1
+  - EventId: 103
+    Token: 6figea
+  - EventId: 107
+    Token: ljcskm
+  - EventId: 108
+    Token: 20znoa
+  - EventId: 185
+    Token: i6t1ge
+  - EventId: 183
+    Token: 8znwoy
+  - EventId: 184
+    Token: s0ffp5
+  - EventId: 105
+    Token: epfo3s

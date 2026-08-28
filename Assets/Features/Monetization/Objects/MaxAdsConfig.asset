@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 68d94bb5376a24edf8de1aa717f7ebea, type: 3}
+  m_Name: MaxAdsConfig
+  m_EditorClassIdentifier: 
+  AndroidRewardedAdId: 8d8540d003d7d82c
+  AndroidInterAdId: 444f4f1668516bf8
+  AndroidAppOpenAdId: 444f4f1668516bf8
+  AndroidBannerAdId: 079a89b5ccd7882d
+  IOSRewardedAdId: ac3f33d083453abb
+  IOSInterAdId: eb45ede69d000f46
+  IOSAppOpenAdId: eb45ede69d000f46
+  IOSBannerAdId: fa754f46500e5202

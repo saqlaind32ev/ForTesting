@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b1c7abb57b53c47648f50797a1e62eee, type: 3}
+  m_Name: PiggyBankSystem
+  m_EditorClassIdentifier: 
+  PiggyBankIAPItem: {fileID: 11400000, guid: 2d7e30273e07d4ccb804332cd53ae12e, type: 2}
+  IAPStore: {fileID: 11400000, guid: 5afa2ae6a5b8f40baa31927433584c65, type: 2}
+  ApplicationUserState: {fileID: 11400000, guid: 7516042adda2a49ca94d08cdc25be363, type: 2}
+  Coins: {fileID: 11400000, guid: ee455582d616442e6ac9329233d1234b, type: 2}
+  PiggyBankConfig: {fileID: 11400000, guid: 9412ed1aa0fe54f818b885946faf5250, type: 2}
+  LastSeenPiggyBankValue: {fileID: 11400000, guid: 05e393f2b5ea749d0a00c14966400b4c, type: 2}
+  PiggyViewFrequency: {fileID: 11400000, guid: eb9fbf57042f847d79f0c74a1be33d3c, type: 2}
+  PlayerCoins: {fileID: 11400000, guid: 0b258b489a6e4402ba5a70807bb9a7a1, type: 2}
+  HasSeenPiggyFSP: {fileID: 11400000, guid: 9ca67cebdf1ed4b1f88a1e33e1057ca3, type: 2}

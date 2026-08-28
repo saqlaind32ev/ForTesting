@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 30418366cc480418e810e7e177d6c8b0, type: 3}
+  m_Name: SplashState
+  m_EditorClassIdentifier: 
+  NextState: {fileID: 11400000, guid: 7e3fac2088fc5496bbb1c36a5435be5c, type: 2}
+  MusicEnabled: {fileID: 11400000, guid: 73218f47774964462a4aed616abdeada, type: 2}
+  SoundEnabled: {fileID: 11400000, guid: 7dee6eec71c0e476f9ccef627c583271, type: 2}
+  HapticsEnabled: {fileID: 11400000, guid: d9edd55945624406c90da431ca184d7c, type: 2}
+  GameState: {fileID: 11400000, guid: 3b0c28987682741b38632b74b30189ea, type: 2}
+  AnalyticsSystem: {fileID: 11400000, guid: b43f277d14ada4901a4e4bc8f472637e, type: 2}
+  BackgroundSounds: {fileID: 11400000, guid: 0fbcba9217088486187bbbb2855c1438, type: 2}
+  MainMenuState: {fileID: 11400000, guid: 7e3fac2088fc5496bbb1c36a5435be5c, type: 2}
+  IAPStore: {fileID: 11400000, guid: 5afa2ae6a5b8f40baa31927433584c65, type: 2}
+  LiveOpsSystem: {fileID: 11400000, guid: d40c015e46b824aa3be4fa0afcec0ebf, type: 2}
+  MainMenuConfig: {fileID: 11400000, guid: 9d4f45fe64106482ab26718c0ef109c1, type: 2}
+  HelioCustomerSupport: {fileID: 11400000, guid: 31c88921d89b440e38c7a75ca6820b28, type: 2}
+  MainFontAsset: {fileID: 11400000, guid: 704164bf3d5ef4b78b03f9ea2c15d4fd, type: 2}

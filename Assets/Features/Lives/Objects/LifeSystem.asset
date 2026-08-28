@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 288945d671c5c47188cab2a0244949d7, type: 3}
+  m_Name: LifeSystem
+  m_EditorClassIdentifier: 
+  InfiniteLivesBooster: {fileID: 11400000, guid: efe9f13b162794af5a76f0aad56645de, type: 2}
+  LivesRefillConfig: {fileID: 11400000, guid: e558bdd1bda68423cba4aae67f2ee8ac, type: 2}
+  Level: {fileID: 11400000, guid: 6f1cbf45fa7bb4fbf9b0860a638700bc, type: 2}
+  LivesRefillTime: {fileID: 11400000, guid: 794ccc07d4ed34e57a1198b539ea2a47, type: 2}
+  UsedFreeLivesRefill: {fileID: 11400000, guid: a3daf06c898f04076ae61f5dd0f7ba99, type: 2}
+  ExtraLivesBoosterActive: {fileID: 11400000, guid: be75983ccea154585b096d36d544761f, type: 2}

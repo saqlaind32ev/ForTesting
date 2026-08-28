@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 034c6681aba13488ba4099cad0bdcedb, type: 3}
+  m_Name: IAPStore
+  m_EditorClassIdentifier: 
+  Coins: {fileID: 11400000, guid: 0b258b489a6e4402ba5a70807bb9a7a1, type: 2}
+  ServerTimeSystem: {fileID: 11400000, guid: e026e403ce6a644f9ac20d3715044346, type: 2}
+  FakeStoreUIMode: 0
+  IAPItems:
+  - {fileID: 11400000, guid: cdd11c9352e5f4bf7aa8cd889b4048ea, type: 2}
+  - {fileID: 11400000, guid: 08b2365c0f52d46acb20bfa16af4e81f, type: 2}
+  - {fileID: 11400000, guid: aa35f738c4ce843efaae6b59c0fb8243, type: 2}
+  - {fileID: 11400000, guid: d8e625b9bec804985991ef6047cfaf30, type: 2}
+  - {fileID: 11400000, guid: 2f1a44a24b46f4a5bbe38347a1488e98, type: 2}
+  - {fileID: 11400000, guid: 4916659cbf899428ba4df62cc82e73f8, type: 2}
+  - {fileID: 11400000, guid: fcb31ea82ff304826b37fa28004c0b2b, type: 2}
+  - {fileID: 11400000, guid: 8de5cb9c2af5144fdb160905cb70f248, type: 2}
+  - {fileID: 11400000, guid: 2d7e30273e07d4ccb804332cd53ae12e, type: 2}
+  - {fileID: 11400000, guid: de814d241dd8c42b49a03f9b00cf120d, type: 2}
+  - {fileID: 11400000, guid: 15c7a5009262a4d14b73c523e5b3597a, type: 2}
+  IAPRecordBook: {fileID: 11400000, guid: b990bbfac2fdb443d8434e20f22cbbf7, type: 2}
+  TotalSpending: {fileID: 11400000, guid: ad97a8e6471634b0fbfcf9f3cd8ae3c9, type: 2}
+  CurrentLevelTotalIAPRevenue: {fileID: 11400000, guid: 735a81b66aadc49c19ea456ef4069c80, type: 2}
+  RemoveAds: {fileID: 11400000, guid: 55f251b649b664e928a3a9e080a0ecfe, type: 2}
+  PremiumUser: {fileID: 11400000, guid: 7817cc8f6a17f40a993b747427b3e269, type: 2}

@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ebc0ba1b5ef6b4a6b9dd53d7eadfea16, type: 3}
+  m_Name: AppLovinSettings
+  m_EditorClassIdentifier: 
+  qualityServiceEnabled: 1
+  sdkKey: GQ9W-_varDc36Q7hpqb_AX6dG9UqOVAewJ9uJ3T8G4CNUJ4H8fHJCNySXQGwwRZqlki2nAB2ENPkhU_q8G8Ke4
+  customGradleVersionUrl: 
+  customGradleToolsVersion: 
+  adMobAndroidAppId: ca-app-pub-6760272437630577~7287053688
+  adMobIosAppId: ca-app-pub-6760272437630577~8025420285

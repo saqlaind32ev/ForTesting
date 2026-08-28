@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2c20e81d741aa4552aa6ff2a4a05ebf3, type: 3}
+  m_Name: StoreAnimationConfig
+  m_EditorClassIdentifier: 
+  SlideInDuration: 0.3
+  DelayBetweenItems: 0.02
+  SlideInEase: 9
+  SlideOutDuration: 0.6
+  SlideOutEase: 26

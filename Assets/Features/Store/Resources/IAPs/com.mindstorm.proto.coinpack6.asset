@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f7b0829d07ca44fb2b49a754a99dbd8a, type: 3}
+  m_Name: com.mindstorm.proto.coinpack6
+  m_EditorClassIdentifier: 
+  SKU: com.mindstorm.proto.coinpack6
+  Title: Coin Pack 6
+  Price: 99.99
+  ProductType: 0
+  Rewards:
+  - Amount: 100000
+    ExtraPercentage: 0
+    RewardType: {fileID: 11400000, guid: 3840e27de9c454e5793e2caefc8224d2, type: 2}
+  CurrencyType: 0
+  DealType: 0
+  OfferType: 3
+  StoreCardName: SmallGridItem
+  ExtraValuePct: 0
+  Icon: {fileID: 21300000, guid: edc11b9018f2b43b6993110d1df9c4ee, type: 3}

@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 35edf6ff91ab74e74af97fab36efe408, type: 3}
+  m_Name: ForceUpdateConfig
+  m_EditorClassIdentifier: 
+  RemoteJsonVariable: {fileID: 11400000, guid: abfa8a56b71fe4137b24480d9ed3e077, type: 2}
+  FirebaseActivationEvent: 
+  JsonDataForFirebase:
+    MinLevel: 0
+    MaxLevel: 0
+    IsEnabled: 0
+    UserTag: NoTag
+    ExperimentName: NoExperiment
+    MinimumVersion: 0.1.0
+    ShowCrossButton: 1
+  HasMinimumVersion: {fileID: 11400000, guid: 2acce74b83225414b97e0e0d55f998f8, type: 2}

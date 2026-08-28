@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9936d1c53ff9f42169685448cedf13bc, type: 3}
+  m_Name: DailyRewardConfig
+  m_EditorClassIdentifier: 
+  RemoteJsonVariable: {fileID: 11400000, guid: c62ba1c96cc9e44c1aed29a9c334252b, type: 2}
+  FirebaseActivationEvent: 
+  JsonDataForFirebase:
+    MinLevel: 0
+    MaxLevel: 0
+    IsEnabled: 1
+    UserTag: NoTag
+    ExperimentName: NoExperiment
+    FreeRewardCooldown: 3600
+    RVRewardsCooldown: 43200
+    FreeReward:
+      Amount: 10
+      Type: Coins
+    RVRewards:
+    - Amount: 100
+      Type: Coins
+    - Amount: 200
+      Type: Coins
+    - Amount: 1800
+      Type: InfiniteLives
+    - Amount: 300
+      Type: Coins

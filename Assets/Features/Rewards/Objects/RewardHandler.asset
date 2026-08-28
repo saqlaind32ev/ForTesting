@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 547c700be6dd7404e8eee10b7db5f784, type: 3}
+  m_Name: RewardHandler
+  m_EditorClassIdentifier: 
+  RemoveAdsRewardType: {fileID: 11400000, guid: d5132984ad8e9409b8c2a336edf5b40d, type: 2}
+  ClearRewardType: {fileID: 11400000, guid: ce1955072c1d846ec820e691d761675a, type: 2}
+  MagnetRewardType: {fileID: 11400000, guid: d711983f2e01447dea9100ce9efcc4b9, type: 2}
+  ShuffleRewardType: {fileID: 11400000, guid: f00aca139dcc84644853aa65e286b49c, type: 2}
+  ExtraSlotRewardType: {fileID: 11400000, guid: 2fa9918c8f7104f2fa58c193af63de29, type: 2}
+  CoinsRewardType: {fileID: 11400000, guid: 3840e27de9c454e5793e2caefc8224d2, type: 2}
+  InfiniteLivesRewardType: {fileID: 11400000, guid: c621623e12d9d461486e3875dd554b5c, type: 2}
+  LivesRewardType: {fileID: 11400000, guid: 3cfb75990ac8e4fdea71d041c3f887cd, type: 2}
+  GoldPassRewardType: {fileID: 11400000, guid: 223da239d1189486fb00e5ff5b25bce0, type: 2}
+  Coin: {fileID: 11400000, guid: 0b258b489a6e4402ba5a70807bb9a7a1, type: 2}
+  RemoveAds: {fileID: 11400000, guid: 55f251b649b664e928a3a9e080a0ecfe, type: 2}
+  LifeSystem: {fileID: 11400000, guid: b205e7903efd249c39ffcb0ba99c1734, type: 2}
+  ClearBooster: {fileID: 11400000, guid: cc95e221ce5f74f1489bcd5eaf3cfbe4, type: 2}
+  MagnetBooster: {fileID: 11400000, guid: b887e0aee507e4c889eea6b7fc93ce8b, type: 2}
+  ShuffleBooster: {fileID: 11400000, guid: 853b0976bc1a347ddb439e383c1ae3e1, type: 2}
+  ExtraSlotBooster: {fileID: 11400000, guid: bc9fad9fd067048849e103eccdd1a705, type: 2}
+  BattlePassSystem: {fileID: 11400000, guid: 2a6da729efc504d71a204906ad30b6f4, type: 2}

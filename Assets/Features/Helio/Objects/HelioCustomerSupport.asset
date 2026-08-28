@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67bcbeb6852d7476f95830517fdf8b0b, type: 3}
+  m_Name: HelioCustomerSupport
+  m_EditorClassIdentifier: 
+  UserId: {fileID: 11400000, guid: f34154867717a424385224c435cbb76c, type: 2}
+  Level: {fileID: 11400000, guid: 6f1cbf45fa7bb4fbf9b0860a638700bc, type: 2}
+  PremiumUser: {fileID: 11400000, guid: 7817cc8f6a17f40a993b747427b3e269, type: 2}
+  Coin: {fileID: 11400000, guid: 0b258b489a6e4402ba5a70807bb9a7a1, type: 2}
+  HelioSettings: {fileID: 11400000, guid: e21cf751ee8f94217b24842f1c8acbd7, type: 2}
+  BackgroundSounds: {fileID: 11400000, guid: 0fbcba9217088486187bbbb2855c1438, type: 2}

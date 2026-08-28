@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 428292eb3b2454f73830a18656ae5ef7, type: 3}
+  m_Name: InterstitialSystem
+  m_EditorClassIdentifier: 
+  ApplicationUserState: {fileID: 11400000, guid: 7516042adda2a49ca94d08cdc25be363, type: 2}
+  InterstitialAd: {fileID: 11400000, guid: fb0fac384ac8e4f448a1003622298568, type: 2}
+  AppOpenAd: {fileID: 11400000, guid: 8cd64047fe8f04f07b5ca9fb42944f20, type: 2}
+  AdsConfig: {fileID: 11400000, guid: 7e619c6e753d0400083cf68e801d0a1b, type: 2}
+  AdPlacement: {fileID: 11400000, guid: 728607ae239df4b50b2f16a967409c70, type: 2}
+  RemoveAds: {fileID: 11400000, guid: 55f251b649b664e928a3a9e080a0ecfe, type: 2}
+  Level: {fileID: 11400000, guid: 6f1cbf45fa7bb4fbf9b0860a638700bc, type: 2}
+  LastAdShowTime: {fileID: 11400000, guid: 4716420191b1f4e279551be0476c0be6, type: 2}

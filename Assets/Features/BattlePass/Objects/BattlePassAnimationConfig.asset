@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e9244119cb8e466b93ad8877cf67a85, type: 3}
+  m_Name: BattlePassAnimationConfig
+  m_EditorClassIdentifier: 
+  IconFadeValue: 0.9
+  ScaleDuration: 0.3
+  FadeDelay: 0.5
+  IntervalDuration: 0.2
+  FadeDuration: 0.3
+  Move_Y_Offset: 150
+  MoveDuration: 0.6
+  WaitBeforeReseting: 0.5
+  RewardAnimationEase: 4
+  NormalizedScrollStartPosition: 0.5
+  ScrollDuration: 1.5
+  ScrollTime: 0.1
+  FillBarMoveTime: 1100
+  CardsUpdateTime: 28
+  ScrollEase: 21
+  ShakeDuration: 0.5
+  ShakeStrenght: {x: 0, y: 0, z: 10}
+  ShakeVibrato: 50
+  ShakeEase: 16
+  ActivateButtonSizeDownValue: {x: 20, y: -20}
+  ActivateButtonSizeDownDuration: 0.3
+  ActivateButtonSizeUpValue: {x: -20, y: 20}
+  ActivateButtonSizeUpDuration: 0.1
+  ActivateButtonSizeDownValue2: {x: 10, y: -10}
+  ActivateButtonSizeDownDuration2: 0.1
+  ActivateButtonSizeUpValue2: {x: 0, y: 0}
+  ActivateButtonSizeUpDuration2: 0.2

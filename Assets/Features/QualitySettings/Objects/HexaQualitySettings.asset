@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e95da32970d724fdda0ab605efb13f85, type: 3}
+  m_Name: HexaQualitySettings
+  m_EditorClassIdentifier: 
+  HexaQualitySetiingsConfig: {fileID: 11400000, guid: aad529fa391034720a00658f5d6fff01, type: 2}
+  PerformanceModeEnabled: {fileID: 11400000, guid: 3e57c7286aff940d8a4195e7ffa2b8c5, type: 2}
+  SaveString: {fileID: 11400000, guid: 66459d713a7b049f2b5aa2cabe229ad0, type: 2}
+  CanShowEventLogs: {fileID: 11400000, guid: c1144fed67c6b4bdc80568b39b7719c9, type: 2}

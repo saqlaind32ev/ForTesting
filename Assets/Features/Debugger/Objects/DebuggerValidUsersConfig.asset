@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5f85c841280584d078be67bebcb84372, type: 3}
+  m_Name: DebuggerValidUsersConfig
+  m_EditorClassIdentifier: 
+  RemoteJsonVariable: {fileID: 11400000, guid: c1e2f1bd56e11495fa2c5b6701fc9cbd, type: 2}
+  FirebaseActivationEvent: 
+  JsonDataForFirebase:
+    MinLevel: 0
+    MaxLevel: 0
+    IsEnabled: 1
+    UserTag: NoTag
+    ExperimentName: NoExperiment
+    IsGlobalAllowed: 1
+    UsersList:
+    - 13beba8bdda11c2518864065d6d07deb
+  UserId: {fileID: 11400000, guid: f34154867717a424385224c435cbb76c, type: 2}
